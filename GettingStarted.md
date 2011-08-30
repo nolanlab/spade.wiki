@@ -1,0 +1,29 @@
+CytoSPADE is distributed as a multi-platform R package. An interactive GUI is available as a plugin for the [Cytoscape](http://cytoscape.org) Network Visualization Platform.
+
+## Prerequisites
+1. Latest version of [R](http://cran.r-project.org)
+2. Latest version of [Cytoscape](http://cytoscape.org)
+
+## Install
+### Install CytoSPADE R Package
+1. Download the appropriate spade package for your system
+1. Open R and run the following commands:
+    
+        source("http://bioconductor.org/biocLite.R")
+        biocLite(c("igraph","flowCore"))
+
+1. Install the SPADE R package. In R, run *one* of the following commands:
+
+        install.packages("<PATH/TO/SPADE/PACKAGE/YOU/DOWNLOADED>",repos=NULL)  # For Windows or OSX
+        install.packages("<PATH/TO/SPADE/PACKAGE/YOU/DOWNLOADED>",repos=NULL,type="source")  # For Linux, or to install from source
+
+### Install the CytoSCAPE Cytoscape plugin
+1. Once R and the SPADE R-package are installed, open R and run the following commands:
+
+        library(spade)
+        SPADE.installPlugin("<PATH/TO/CYTOSCAPE/INSTALL>")
+
+    `<PATH/TO/CYTOSCAPE/INSTALL>` is the path to your Cytoscape install. On OSX for example, it is typically something like `/Applications/Cytoscape_2.8.1` (for Cytoscape version 2.8.1).
+
+## Usage
+Open Cytoscape and select *Plugins -> SPADE* to begin using the Cytoscape plugin. For additional documentation about the R package, you can view the package vignette with `vignette("SPADE")` at the R prompt. Additionally all of the functions in the SPADE R package are documented; view their manual pages with `?<function>`, e.g., `?SPADE.driver`, at the R prompt.
