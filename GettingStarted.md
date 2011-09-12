@@ -1,12 +1,18 @@
 CytoSPADE is distributed as a multi-platform R package. An interactive GUI is available as a plugin for the [Cytoscape](http://cytoscape.org) Network Visualization Platform.
 
 ## Prerequisites
-1. Latest version of [R](http://cran.r-project.org)
-2. Latest version of [Cytoscape](http://cytoscape.org)
+1. Version 2.13.* of [R](http://cran.r-project.org)
+2. Version 2.8.* of [Cytoscape](http://cytoscape.org)
 
 ## Install
 ### Install CytoSPADE R Package
 1. Download the appropriate spade package for your system
+    
+    Source and binary R packages are available via the "Downloads" button in the right hand side of the description box in the [source listing](//github.com/nolanlab/spade). Select the appropriate package for your system:
+    - _Linux:_ spade_\<VERSION\>.tar.gz (note this a source package, you will need g++ installed to build the package)
+    - _OSX:_ spade_\<VERSION\>.tgz (binary package for OSX, no compiler needed)
+    - _Windows:_ spade_\<VERSION\>.zip (binary package for Windows, no compiler needed)
+
 1. Open R and run the following commands:
     
         source("http://bioconductor.org/biocLite.R")
