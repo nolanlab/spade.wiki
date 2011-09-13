@@ -13,7 +13,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
     - _OSX:_ spade_\<VERSION\>.tgz (binary package for OSX, no compiler needed)
     - _Windows:_ spade_\<VERSION\>.zip (binary package for Windows, no compiler needed)
 
-1. Open R and run the following commands:
+1. Install the R package dependencies via BioConductor. Open R and run the following commands:
     
         source("http://bioconductor.org/biocLite.R")
         biocLite(c("igraph","flowCore"))
@@ -24,7 +24,8 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         install.packages("<PATH/TO/SPADE/PACKAGE/YOU/DOWNLOADED>",repos=NULL,type="source")  # For Linux, or to install from source
 
 ### Install the CytoSCAPE Cytoscape plugin
-1. Once R and the SPADE R-package are installed, open R and run the following commands:
+1. Install [Cytoscape](http://www.cytoscape.org/download.html) (Installers available for all platforms)
+1. Once Cytoscape, R and the SPADE R-package are installed, open R and run the following commands:
 
         library(spade)
         SPADE.installPlugin("<PATH/TO/CYTOSCAPE/INSTALL>")
