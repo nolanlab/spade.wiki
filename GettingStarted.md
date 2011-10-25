@@ -11,20 +11,30 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 ### Install CytoSPADE R Package
 1. Download the appropriate spade package for your system
     
-    Source and binary R packages are available via the "Downloads" button in the right hand side of the description box in the [source listing](//github.com/nolanlab/spade). Select the appropriate package for your system:
+    Source and binary R packages are available at [source listing](//github.com/nolanlab/spade/downloads). Select the appropriate package for your system:
     - _Linux:_ spade_\<VERSION\>.tar.gz (note this a source package, you will need g++ installed to build the package)
     - _OSX:_ spade_\<VERSION\>.tgz (binary package for OSX, no compiler needed)
     - _Windows:_ spade_\<VERSION\>.zip (binary package for Windows, no compiler needed)
+
+1. Move the downloaded package file to your Desktop.  
+
+1. **Windows**:  Rename the file to _spade.zip_
 
 1. Install the R package dependencies via BioConductor. Open R and run the following commands:
     
         source("http://bioconductor.org/biocLite.R")
         biocLite(c("igraph","flowCore"))
 
+1. Set your working directory to the folder containing the SPADE package (i.e. your Desktop)
+    - **Windows**:  File --> Change dir... (select your Desktop)
+    - **Mac**:  Misc --> Change Working Directory... (select your Desktop)
+
 1. Install the SPADE R package. In R, run *one* of the following commands:
 
-        install.packages("<PATH/TO/SPADE/PACKAGE/YOU/DOWNLOADED>",repos=NULL)  # For Windows or OSX
-        install.packages("<PATH/TO/SPADE/PACKAGE/YOU/DOWNLOADED>",repos=NULL,type="source")  # For Linux, or to install from source
+        install.packages("./**spadepackagefilename.zip**",repos=NULL)  # For Windows
+        install.packages("./**spadepackagefilename.tgz**",repos=NULL)  # For OSX
+        install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # For Linux
+        install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # To install from source
 
 ### Install the CytoSCAPE Cytoscape plugin
 1. Install [Cytoscape](http://www.cytoscape.org/download.html) (Installers available for all platforms)
