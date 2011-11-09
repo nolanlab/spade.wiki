@@ -36,7 +36,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # For Linux
         install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # To install from source
 
-### Install the CytoSCAPE Cytoscape plugin
+### Install the CytoSPADE Cytoscape plugin
 1. Install [Cytoscape](http://www.cytoscape.org/download.html) (Installers available for all platforms)
 1. Once Cytoscape, R and the SPADE R-package are installed, open R and run the following commands:
 
