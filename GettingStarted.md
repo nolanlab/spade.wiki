@@ -37,9 +37,9 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # To install from source
 
 1. Test the installation by typing at the R prompt:
-    library(spade)
+        library(spade)
 You should see the following output:
-    Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.2/plugins
+        Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.2/plugins
 - Mac users:  If you see an error "Error in dyn.load(file, DLLpath = DLLpath, ...)", please perform the workaround [here](https://github.com/nolanlab/spade/issues/14)
 
 
