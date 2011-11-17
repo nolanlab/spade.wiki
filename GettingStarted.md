@@ -42,9 +42,9 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 
     - You should see the following output:
 
-        Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.2/plugins
+        > Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.2/plugins
 
-- Mac users:  If you see an error "Error in dyn.load(file, DLLpath = DLLpath, ...)", please perform the workaround [here](https://github.com/nolanlab/spade/issues/14)
+    - Mac users:  If you see an error "Error in dyn.load(file, DLLpath = DLLpath, ...)", please perform the workaround [here](https://github.com/nolanlab/spade/issues/14)
 
 
 ### Install the CytoSPADE Cytoscape plugin
