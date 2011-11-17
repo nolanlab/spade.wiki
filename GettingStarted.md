@@ -5,7 +5,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 
     R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. Note that at present we only build SPADE binary packages for OSX for 64-bit architectures. Thus on OSX, unless you have the appropriate build tools installed, you should choose 64-bit R.
 
-2. Version 2.8.* of [Cytoscape](http://cytoscape.org)
+2. Version 2.8.* of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
 
 ## Install
 ### Install CytoSPADE R Package
