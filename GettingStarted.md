@@ -31,20 +31,16 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 
 1. Install the SPADE R package. In R, run *one* of the following commands:
 
-        install.packages("./**spadepackagefilename.zip**",repos=NULL)  # For Windows
-        install.packages("./**spadepackagefilename.tgz**",repos=NULL)  # For OSX
-        install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # For Linux
-        install.packages("./**spadepackagefilename.tar.gz**",repos=NULL,type="source")  # To install from source
+        install.packages("/Path/to/downloaded/SPADE/file",repos=NULL)  # For OSX and Windows
+        install.packages("/Path/to/downloaded/SPADE/file",repos=NULL,type="source")  # For Linux or to install from source
+        
+    Note, if you followed the instructions above and changed your working directory to the location where you downloaded the SPADE file, the "/Path/to/downloaded/SPADE/file" will just be "./", e.g., "./spade_0.3.3.tgz" on OSX.
 
 1. Test the installation by typing at the R prompt:
 
         library(spade)
 
-    - You should see the following output:
-
-        > Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.2/plugins
-
-    - Mac users:  If you see an error "Error in dyn.load(file, DLLpath = DLLpath, ...)", please perform the workaround [here](https://github.com/nolanlab/spade/issues/14)
+    - Mac users:  If you see an error "Error in dyn.load(file, DLLpath = DLLpath, ...)", pleas perform the workaround [here](https://github.com/nolanlab/spade/issues/14)
 
 
 ### Install the CytoSPADE Cytoscape plugin
@@ -55,6 +51,10 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         SPADE.installPlugin("<PATH/TO/CYTOSCAPE/INSTALL>")
 
     `<PATH/TO/CYTOSCAPE/INSTALL>` is the path to your Cytoscape install. On OSX for example, it is typically something like `/Applications/Cytoscape_v2.8.2` (for Cytoscape version 2.8.2).
+
+    You should see output like the following:
+
+        > Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.2/plugins
 
 ## Usage
 Open Cytoscape and select *Plugins -> SPADE* to begin using the Cytoscape plugin. For additional documentation about the R package, you can view the package vignette with `vignette("SPADE")` at the R prompt. Additionally all of the functions in the SPADE R package are documented; view their manual pages with `?<function>`, e.g., `?SPADE.driver`, at the R prompt.
