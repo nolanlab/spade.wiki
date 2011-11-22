@@ -29,7 +29,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
     - **Windows**:  File --> Change dir... (select your Desktop)
     - **Mac**:  Misc --> Change Working Directory... (select your Desktop)
 
-1. Install the SPADE R package. In R, run *one* of the following commands:
+1. Install the SPADE R package. **Mac users** can follow [this graphical tutorial](http://www.stanford.edu/~esimonds/SPADE_Mac_graphical_installation_instructions.pdf). Otherwise, in R, run *one* of the following commands:
 
         install.packages("/Path/to/downloaded/SPADE/file",repos=NULL)  # For OSX and Windows
         install.packages("/Path/to/downloaded/SPADE/file",repos=NULL,type="source")  # For Linux or to install from source
@@ -48,9 +48,9 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 1. Once Cytoscape, R and the SPADE R-package are installed, open R and run the following commands:
 
         library(spade)
-        SPADE.installPlugin("<PATH/TO/CYTOSCAPE/INSTALL>")
+        SPADE.installPlugin("/Applications/Cytoscape_v2.8.2")
 
-    `<PATH/TO/CYTOSCAPE/INSTALL>` is the path to your Cytoscape install. On OSX for example, it is typically something like `/Applications/Cytoscape_v2.8.2` (for Cytoscape version 2.8.2).
+    Change `/Applications/Cytoscape_v2.8.2` in the example above to the path to your Cytoscape installation. On OS X, it is typically in `/Applications/Cytoscape_v2.8.2`.
 
     You should see output like the following:
 
