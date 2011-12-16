@@ -12,9 +12,9 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 1. Download the appropriate spade package for your system
     
     Source and binary R packages are available at [source listing](//github.com/nolanlab/spade/downloads). Select the appropriate package for your system:
-    - _Linux:_ spade_\<VERSION\>.tar.gz (note this a source package, you will need g++ installed to build the package)
-    - _OSX:_ spade_\<VERSION\>.tgz (binary package for OSX, no compiler needed)
-    - _Windows:_ spade_\<VERSION\>.zip (binary package for Windows, no compiler needed)
+    - _Linux:_ spade_VERSION.tar.gz (note this a source package, you will need g++ installed to build the package)
+    - _OSX:_ spade_VERSION.tgz (binary package for OSX, no compiler needed)
+    - _Windows:_ spade_VERSION.zip (binary package for Windows, no compiler needed)
 
 1. Move the downloaded package file to your Desktop.  
 
@@ -42,8 +42,13 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 
         library(spade)
 
-    - Mac users:  If you see an error "Error in dyn.load(file, DLLpath = DLLpath, ...)", pleas perform the workaround [here](https://github.com/nolanlab/spade/issues/14)
+    You should see output like the following (ignore the Warning message):
 
+        > library(spade)
+        Loading required package: igraph
+        Scalable Robust Estimators with High Breakdown Point (version 1.3-01)
+        Warning message:
+        replacing previous import '.\__C\__character' when loading 'methods'
 
 ### Install the CytoSPADE Cytoscape plugin
 1. Install [Cytoscape](http://www.cytoscape.org/download.html) (Installers available for all platforms)
