@@ -48,7 +48,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         Loading required package: igraph
         Scalable Robust Estimators with High Breakdown Point (version 1.3-01)
         Warning message:
-        replacing previous import '.\__C\__character' when loading 'methods'
+        replacing previous import '.__C__character' when loading 'methods'
 
 ### Install the CytoSPADE Cytoscape plugin
 1. Install [Cytoscape](http://www.cytoscape.org/download.html) (Installers available for all platforms)
