@@ -25,6 +25,8 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         source("http://bioconductor.org/biocLite.R")
         biocLite(c("igraph","flowCore"))
 
+    - If R asks, "Update all/some/none? [a/s/n]:", type **a** and press **Enter**
+
 1. Set your working directory to the folder containing the SPADE package (i.e. your Desktop)
     - **Windows**:  File --> Change dir... (select your Desktop)
     - **Mac**:  Misc --> Change Working Directory... (select your Desktop)
