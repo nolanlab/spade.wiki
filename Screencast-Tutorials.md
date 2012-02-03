@@ -1,4 +1,3 @@
-
 These screencasts are outdated -- they are from an older version of the SPADE GUI.  However, until we make new ones, they may be helpful.  Screencasts 5-7 are still pretty accurate.  Thanks for bearing with us.
 
 [Part 1:  Installing R and Cytoscape prerequisites](http://www.youtube.com/watch?v=gmRV7YAH8hk)
