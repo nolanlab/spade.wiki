@@ -3,7 +3,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 ## Prerequisites
 1. Version 2.14.x of R for [Mac](http://cran.r-project.org/bin/macosx/old/R-2.14.2.pkg), [Windows](http://cran.r-project.org/bin/windows/base/old/2.14.2/R-2.14.2-win.exe), or [Linux](http://cran.r-project.org/bin/linux/)
 
-**Do not use R version 2.15**
+    **Do not use R version 2.15**
 
     R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. Note that at present we only build SPADE binary packages for OSX for 64-bit architectures. Thus on OSX, unless you have the appropriate build tools installed, you should choose 64-bit R.
 
