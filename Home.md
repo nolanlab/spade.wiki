@@ -2,5 +2,5 @@ CytoSPADE (Cyto Spanning tree Progression of Density Normalized Events) is a too
 
 ### Quick Links
 1. [[GettingStarted]]
-1. [[Example_Usage]]
+1. [Example Usage][[Example-Usage]]
 1. [[FAQ]]
