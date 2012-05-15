@@ -70,4 +70,4 @@ A wide range of cell types are visible, and it is not practical to give an exhau
 - CD117: Bright on multilineage progenitors; dim on pro-erythroblasts.
 - CD47: Bright on early multilineage progenitors (MPP and HSC), pro-erythroblasts, and pre-B cells.  Dim on many other mature cell types.
 - HLA-DR: Bright on late multilineage progenitors, promonocytes, and mature B cells and pro-B cells; dim on mature monocytes.
-- CD90: Bright on pro-B and mature B cells; dim on HSC; negative on MPP; dim on 
+- CD90: Bright on pro-B and mature B cells; dim on HSC; negative on MPP; dim on other myeloid progenitors.
