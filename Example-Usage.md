@@ -31,10 +31,10 @@ Note that this demo dataset was manually gated on Cytobank.org with three gates:
 2.  A "Singlets2" gate excluding CD45(super-high) events. This helps exclude doublets.
 3.  A "CD44pos" gate selecting CD44(pos) events.  The cutoff for CD44 positivity was chosen to be somewhat permissive so that erythrocyte progenitors and CD34(pos) progenitors would be included.  This helps exclude red blood cells and platelets, which were extremely plentiful in this sample despite the fact that it was Ficoll-enriched.
     
-# What are we looking at?  
+### What are we looking at?  
 This is fresh, Ficoll-enriched healthy human bone marrow, with the caveat that we are only looking at the CD44(pos) events as described above.  Cells were live when stained.  This is from the same fresh bone marrow sample referred to as Marrow 1 in Bendal et al., Science, 2011, but all data in that paper from cells that were formaldehyde-fixed prior to staining.  
 
-# What do the markers mean?
+### What do the markers mean?
 A wide range of cell types are visible, and it is not practical to give an exhaustive list here.  Below are some landmarks to orient you, and hopefully from this starting point, you will find your own exciting correlations in the data (in alphabetical order of output filenames):
 
 - CD3:  Canonical T cell marker.  Note:  The Cd(110,111,112,114) parameter is the one you should pay attention to.  This is a derived parameter that is the sum of 4 cadmium isotopes, and therefore shows strong correlation with each of those cadmium isotopes individually.  The summed signal provides the most sensitivity, and is therefore used for clustering.
