@@ -20,3 +20,16 @@
 1. **Why does percentile-driven downsampling keep so many cells**
 
     Often when using `downsampling_target_pctile` (in lieu of `downsampling_samples`) many more cells are retained after downsampling then expected. For example, you might have a target percentile of 10%, but retain 92% of the cells. Why does this happen? As its name suggested, target percentile is exactly that a target. Internally SPADE computes the density corresponding with that percentile and then retains all cells with density below that value *and* cells above the density with a probability proportional to the ratio of the cutoff and the density. When working with high-dimensionality, e.g. CyToF data, it can be challenging to compute a meaningful radius in which to compute the density. As a result, almost all cells tend to fall within this radius of each other, and there is little variability in the radius, e.g., there is little difference between the 10th and say 90th percentile. In these cases very few cells are eliminated in the downsampling operation. To mitigate this issue, you can either specific the target number cells, e.g., `downsampling_samples`, or attempt to reduce the dimensionality to just the most relevant markers.
+
+1. **On Windows why is SPADE only using 1 core (I thought it was multithreaded)**
+
+    SPADE uses OpenMP to implemented multithreading. By default we disable OpenMP on Windows due to issues with the pthreads compatibility DLLs. Those users wishing to enable OpenMP support on Windows will need to modify src/Makevars.win to include the following compiler flags:
+
+        PKG_CXXFLAGS=-fopenmp
+        PKG_LIBS=-mthreads -lgomp -lpthread
+
+    and ensure that the necessary pthreads compatibility libraries are installed. These libraries can be down- loaded for 32-bit Windows installations at [http://sourceware.org/pthreads-win32](http://sourceware.org/pthreads-win32).
+
+1. **On OSX I get this error: Abort trap: 6**
+
+    This error seems to result from how OSX implements/supports OpenMP and has been observed by a number of people. By default OpenMP creates as many threads as cores, including hyperthreading cores. Reducing the number of threads to just the number of physical cores seems to fix the issue (and is good practice generally). If you are using the runSPADE script, you can set the `-num_threads` argument, e.g., `-num_threads=4` on a quad-core processor, or set the `OMP_NUM_THREADS` environment variable to the desired number of threads.
