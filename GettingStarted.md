@@ -5,13 +5,13 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
     
     R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R.
 
-2. Version 2.8.2 of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
+2. Version 2.8.2 or later of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
 
 ## Install
 ### Install CytoSPADE R Package
-1. Install the *spade* R package from Bioconductor
+1. Install the *SPADE* R package from Bioconductor
 
-    Both the source and binary packages are available from Bioconductor. *spade* moves quickly, so at present, we suggest you install directly from the current development release of Bioconductor (2.11).
+    Both the source and binary packages are available from Bioconductor. *SPADE* is updated fairly frequently, so at present, we suggest you install directly from the current development release of Bioconductor (2.11).
 
         install.packages("spade", repos=c("http://cran.fhcrc.org/","http://bioconductor.org/packages/2.11/bioc"))
 
