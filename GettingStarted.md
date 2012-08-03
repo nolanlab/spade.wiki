@@ -34,7 +34,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         library(spade)
         SPADE.installPlugin("/Applications/Cytoscape_v2.8.2")
 
-    Change `/Applications/Cytoscape_v2.8.2` in the example above to the path to your Cytoscape installation. On OS X, it is typically in `/Applications/Cytoscape_v2.8.2`.
+    Change `/Applications/Cytoscape_v2.8.2` in the example above to the path to your Cytoscape installation. On OS X, it is typically in `/Applications/Cytoscape_v2.8.2`. On Windows, it is typically `C:/Program Files/Cytoscape_v2.8.2`. Note: If you use Windows Vista or Windows 7, you need to right-click on R and select "Run as administrator" to be able to save the plugin to your Program Files directory.
 
     You should see output like the following:
 
