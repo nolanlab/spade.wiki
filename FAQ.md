@@ -45,8 +45,8 @@
 
     Your computer is probably set to use commas instead of periods as the decimal point. We are working on a fix (https://github.com/nolanlab/spade/issues/45), but meanwhile, here are several work-arounds in approximate order of how easy they are to use:
 
-    A) After you've created your runSPADE.R file, open it and change every instance of `flowCore::arcsinhTransform(a=0, b=0,006667)` (or similar) to use a period.
-    B) If you're on a Macintosh or Linux machine, or on Windows and have Cygwin or the Subsystem for Unix Applications installed, run this command on your file: `sed 's/\([0-9]\),\([0-9]\)/\1\.\2/g' runSPADE.R > runSPADE.R`. 
-    C) If you're on Windows and have Powershell installed, run this command on your file: `cat runSPADE.R | %{$_ -replace "([0-9]),([0-9])", '$1.$2'} > runSPADE-corrected.R`.
-    D) Change your localization settings for Java to always use periods.
-    E) Run SPADE in a virtual machine set for English (e.g.) localization.
+    1. After you've created your runSPADE.R file, open it and change every instance of `flowCore::arcsinhTransform(a=0, b=0,006667)` (or similar) to use a period.
+    1. If you're on a Macintosh or Linux machine, or on Windows and have Cygwin or the Subsystem for Unix Applications installed, run this command on your file: `sed 's/\([0-9]\),\([0-9]\)/\1\.\2/g' runSPADE.R > runSPADE.R`. 
+    1. If you're on Windows and have Powershell installed, run this command on your file: `cat runSPADE.R | %{$_ -replace "([0-9]),([0-9])", '$1.$2'} > runSPADE-corrected.R`.
+    1. Change your localization settings for Java to always use periods.
+    1. Run SPADE in a virtual machine set for English (e.g.) localization.
