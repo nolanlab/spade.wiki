@@ -33,3 +33,20 @@
 1. **On OSX I get this error: Abort trap: 6**
 
     This error seems to result from how OSX implements/supports OpenMP and has been observed by a number of people. By default OpenMP creates as many threads as cores, including hyperthreading cores. Reducing the number of threads to just the number of physical cores seems to fix the issue (and is good practice generally). If you are using the runSPADE script, you can set the `-num_threads` argument, e.g., `-num_threads=4` on a quad-core processor, or set the `OMP_NUM_THREADS` environment variable to the desired number of threads.
+
+1. **Error in CheckSlotAssignment(object, name, value)**
+
+    Full error:
+
+        Error in checkSlotAssignment(object, name, value) :
+        assignment of an object of class "numeric" is not valid for slot "transformationId" in an object of class "transform"; is(value, "character") is not TRUE
+        Calls: -> @<- -> slot<- -> checkSlotAssignment
+        Execution halted
+
+    Your computer is probably set to use commas instead of periods as the decimal point. We are working on a fix (https://github.com/nolanlab/spade/issues/45), but meanwhile, here are several work-arounds in approximate order of how easy they are to use:
+
+    A) After you've created your runSPADE.R file, open it and change every instance of `flowCore::arcsinhTransform(a=0, b=0,006667)` (or similar) to use a period.
+    B) If you're on a Macintosh or Linux machine, or on Windows and have Cygwin or the Subsystem for Unix Applications installed, run this command on your file: `sed 's/\([0-9]\),\([0-9]\)/\1\.\2/g' runSPADE.R > runSPADE.R`. 
+    C) If you're on Windows and have Powershell installed, run this command on your file: `cat runSPADE.R | %{$_ -replace "([0-9]),([0-9])", '$1.$2'} > runSPADE-corrected.R`.
+    D) Change your localization settings for Java to always use periods.
+    E) Run SPADE in a virtual machine set for English (e.g.) localization.
