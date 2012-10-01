@@ -43,10 +43,4 @@
         Calls: -> @<- -> slot<- -> checkSlotAssignment
         Execution halted
 
-    Your computer is probably set to use commas instead of periods as the decimal point. We are working on a fix (https://github.com/nolanlab/spade/issues/45), but meanwhile, here are several work-arounds in approximate order of how easy they are to use:
-
-    1. After you've created your runSPADE.R file, open it and change every instance of `flowCore::arcsinhTransform(a=0, b=0,006667)` (or similar) to use a period.
-    1. If you're on a Macintosh or Linux machine, or on Windows and have Cygwin or the Subsystem for Unix Applications installed, run this command on your file: `sed 's/\([0-9]\),\([0-9]\)/\1\.\2/g' runSPADE.R > runSPADE.R`. 
-    1. If you're on Windows and have Powershell installed, run this command on your file: `cat runSPADE.R | %{$_ -replace "([0-9]),([0-9])", '$1.$2'} > runSPADE-corrected.R`.
-    1. Change your localization settings for Java to always use periods.
-    1. Run SPADE in a virtual machine set for English (e.g.) localization.
+    Your computer is probably set to use commas instead of periods as the decimal point. We recently (29-September-2012) fixed this issue. Please update your version of SPADE to the latest (1.5.2) by following the installation instructions in the wiki Getting Started page.
