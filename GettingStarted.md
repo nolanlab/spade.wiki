@@ -7,6 +7,9 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 
 2. Version 2.8.2 or later of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
 
+    Note:  On OS X Mountain Lion, you may see a message "Cytoscape is damaged and cannot be opened".  This is due to the Gatekeeper feature which limits installation to authorized developers.  Instructions to temporarily bypass Gatekeeper can be found [here](http://its.uiowa.edu/apps2/support/article/4038)
+
+   
 ## Install
 ### Install CytoSPADE R Package
 1. Install the *SPADE* R package from Bioconductor
