@@ -5,7 +5,7 @@
           Error: The following parameters in the spillover matrix
           are not present in the flowFrame:
 
-    So what should I do? The best approach is make sure you export both compensated and uncompensated data, along with the compensation matrix. Alternately you can exported compensated data without the compensation matrix, or export uncompensated data with the compensation matrix.
+    So what should I do? The easiest approach is make sure you export both compensated and uncompensated data, along with the compensation matrix. Alternately you can exported compensated data without the compensation matrix, or export uncompensated data with the compensation matrix. Then, when setting up the clustering step in SPADE, select only the parameters without the brackets.
 
 1. **How do I upgrade to a new version?**
 
