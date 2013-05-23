@@ -1,9 +1,9 @@
 CytoSPADE is distributed as a multi-platform R package. An interactive GUI is available as a plugin for the [Cytoscape](http://cytoscape.org) Network Visualization Platform.
 
 ## Prerequisites
-1. Version 2.15 or later of [R](http://www.r-project.org/) for your platform (OSX, Windows and Linux)
+1. Version 2.x of [R](http://www.r-project.org/) for your platform (OSX, Windows and Linux)
     
-    R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R.
+    R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. <b>SPADE is not yet compatible with R 3.x.</b>
 
 2. Version 2.8.2 or later of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
 
