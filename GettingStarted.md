@@ -1,11 +1,15 @@
 CytoSPADE is distributed as a multi-platform R package. An interactive GUI is available as a plugin for the [Cytoscape](http://cytoscape.org) Network Visualization Platform.
 
 ## Prerequisites
-1. Version 2.x of [R](http://www.r-project.org/) for your platform (OSX, Windows and Linux)
-    
-    R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. <b>SPADE is not yet compatible with R 3.x.</b>
+1. Version 2.15.x of [R](http://www.r-project.org/) for your platform:
+    [OSX](http://cran.rstudio.com/bin/macosx/old/R-2.15.1-signed.pkg)
+    [Windows](http://cran.r-project.org/bin/windows/base/old/2.15.3/R-2.15.3-win.exe)
+    [Linux](http://cran.rstudio.com/bin/linux/)
+    <b>SPADE is not yet compatible with R 3.x.</b>
 
-2. Version 2.8.2 or later of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
+    R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. 
+
+2. Version 2.8.2 of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_2/)
 
     Note:  On OS X Mountain Lion, you may see a message "Cytoscape is damaged and cannot be opened".  This is due to the Gatekeeper feature which limits installation to authorized developers.  Instructions to temporarily bypass Gatekeeper can be found [here](http://its.uiowa.edu/apps2/support/article/4038)
 
