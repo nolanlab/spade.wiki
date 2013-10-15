@@ -1,11 +1,10 @@
 CytoSPADE is distributed as a multi-platform R package. An interactive GUI is available as a plugin for the [Cytoscape](http://cytoscape.org) Network Visualization Platform.
 
 ## Prerequisites
-1. Version 2.15.3 of [R](http://www.r-project.org/) for your platform:
+1. Version 2.15 or later of [R](http://www.r-project.org/) for your platform:
     [OSX](http://cran.rstudio.com/bin/macosx/old/R-2.15.3.pkg)
     [Windows](http://cran.r-project.org/bin/windows/base/old/2.15.3/R-2.15.3-win.exe)
     [Linux](http://cran.rstudio.com/bin/linux/)
-    <b>SPADE is not yet compatible with R 3.x.</b>
 
     R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. 
 
@@ -18,11 +17,9 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
 ### Install CytoSPADE R Package
 1. Install the *SPADE* R package from Bioconductor
 
-    Both the source and binary packages are available from Bioconductor. *SPADE* is updated fairly frequently, so at present, we suggest you install directly from the current development release of Bioconductor (2.11).
+    Both the source and binary packages are available from Bioconductor. *SPADE* is updated fairly frequently, so at present, we suggest you install directly from the current development release of Bioconductor (2.12).
 
-        install.packages("spade", repos=c("http://cran.fhcrc.org/","http://bioconductor.org/packages/2.11/bioc"))
-
-    The switch to Bioconductor is recent, so please file an issue if you run into problems.
+        install.packages("spade", repos=c("http://cran.fhcrc.org/","http://bioconductor.org/packages/2.12/bioc"))
 
 1. Test the installation by typing at the R prompt:
 
