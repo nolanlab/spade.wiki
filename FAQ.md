@@ -1,3 +1,19 @@
+1. **How do I use SPADE on non-cytometry data?**
+
+    SPADE was designed to work with flow (fluorescence) and mass cytometry (CyTOF) data. However, theoretically it will work with any sort of tabular data (e.g. gene expression data). The best first step is to convert your data to an FCS file using software such as Mathematica, Matlab or R and then just try running SPADE.
+
+    Often, it is desirable to transform your data. In cytometry, this is usually an ArcSinh-like transformation; in gene expression, this is usually a log transformation. If your data is already transformed, then you should set a linear transform with an argument of 1 when running SPADE:
+
+        TRANSFORMS=flowCore::linearTransform(a=1)
+
+    If it's not already transformed, you could have SPADE do the log transform for you:
+
+        TRANSFORMS=flowCore::logTransform(logbase=2) # for base 2
+
+    SPADE does not normalize each parameter. Whether you want to do that or not ahead of time is up to you and how you think your data will look.
+
+    If you have a success story, or run into problems using SPADE for a secondary indication, please let us know! File an issue or story [here](https://github.com/nolanlab/spade/issues).
+
 1. **How do I apply compensation?**
 
     SPADE by default compensates FCS data if it finds the compensation matrix in the SPILL or SPILLOVER keyword in the FCS file. For most users this should "just work". However, problems emerge if you export only compensated data (often indicated by angle brackets in FlowJo generated files) AND also export the compensation matrix. In this case, SPADE finds the compensation matrix and attempts to apply the compensation only to not find the parameters (because FlowJo inserted brackets in the name) or it "double" compensates. The error you might see in the former case is something like:
@@ -15,13 +31,13 @@
 
 1. **How do I export the attributes for a file?**
 
-    First, SPADE automatically dumps the table of network attributes (rows are nodes, columns are attributes) in the R-readable `*.Rsave` files in the SPADE `output/` directory. If you would like more control over the exported nodes, or wish to create a different file format you can either use R to re-export that table, or do so via the Cytoscape GUI. From within the GUI select the nodes of interest, and then in the "Data Panel" at the bottom of the window, "right click" and select `export -> export table` to save a tab-delimited text file of the network attributes.
+    As of SPADE 1.6 (or bioconductor version 1.10), the attribute tables are automatically produced in `output/tables`.
 
 1. **Why does percentile-driven downsampling keep so many cells**
 
-    Often when using `downsampling_target_pctile` (in lieu of `downsampling_samples`) many more cells are retained after downsampling then expected. For example, you might have a target percentile of 10%, but retain 92% of the cells. Why does this happen? As its name suggested, target percentile is exactly that a target. Internally SPADE computes the density corresponding with that percentile and then retains all cells with density below that value *and* cells above the density with a probability proportional to the ratio of the cutoff and the density. When working with high-dimensionality, e.g. CyToF data, it can be challenging to compute a meaningful radius in which to compute the density. As a result, almost all cells tend to fall within this radius of each other, and there is little variability in the radius, e.g., there is little difference between the 10th and say 90th percentile. In these cases very few cells are eliminated in the downsampling operation. To mitigate this issue, you can either specific the target number cells, e.g., `downsampling_samples`, or attempt to reduce the dimensionality to just the most relevant markers.
+    Often when using `downsampling_target_pctile` (in lieu of `downsampling_samples`) many more cells are retained after downsampling then expected. For example, you might have a target percentile of 10%, but retain 92% of the cells. Why does this happen? As its name suggested, target percentile is exactly that a target. Internally SPADE computes the density corresponding with that percentile and then retains all cells with density below that value *and* cells above the density with a probability proportional to the ratio of the cutoff and the density. When working with high-dimensionality, e.g. CyToF data, it can be challenging to compute a meaningful radius in which to compute the density. As a result, almost all cells tend to fall within this radius of each other, and there is little variability in the radius, e.g., there is little difference between the 10th and say 90th percentile. In these cases very few cells are eliminated in the downsampling operation. To mitigate this issue, you can either specific the target number cells, e.g., `downsampling_target_number`, specify the per-file percent of cells (`downsampling_target_percent`) or attempt to reduce the dimensionality to just the most relevant markers.
 
-1. **On Windows why is SPADE only using 1 core (I thought it was multithreaded)**
+1. **On Windows, why is SPADE only using 1 core? I thought it was multithreaded!**
 
     SPADE uses OpenMP to implemented multithreading. By default we disable OpenMP on Windows due to issues with the pthreads compatibility DLLs. Those users wishing to enable OpenMP support on Windows will need to modify src/Makevars.win to include the following compiler flags:
 
@@ -43,4 +59,4 @@
         Calls: -> @<- -> slot<- -> checkSlotAssignment
         Execution halted
 
-    Your computer is probably set to use commas instead of periods as the decimal point. We recently (29-September-2012) fixed this issue. Please update your version of SPADE to the latest (1.5.2) by following the installation instructions in the wiki Getting Started page.
+    Your computer is probably set to use commas instead of periods as the decimal point. We recently (29-September-2012) fixed this issue. Please update your version of SPADE to the latest (>=1.5.2) by following the installation instructions in the wiki Getting Started page.
