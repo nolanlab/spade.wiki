@@ -12,6 +12,12 @@
 
     SPADE does not normalize each parameter. Whether you want to do that or not ahead of time is up to you and how you think your data will look.
 
+    Because most gene expression data sources yield information for a relatively small number of cells (e.g. 1000), it might be desirable to disable downsampling, or not downsample much. (This depends on how heterogeneous your sample is.) The following setting would target 90% of your cells:
+
+        downsampling_target_percent=0.9
+
+    As when analyzing flow cytometry data, you should increase the target number of nodes slightly for each clustering parameter added. The defaults intended for mass cytometry data are 200 nodes and 10% of cells, assuming 10 to 15 clustering channels and >100,000 cells. Fluorescence cytometry datasets where around six clustering channels are used might target 50 to 100 nodes. Gene expression data might behave similarly but will depend on the distribution of signals for each channel.
+
     If you have a success story, or run into problems using SPADE for a secondary indication, please let us know! File an issue or story [here](https://github.com/nolanlab/spade/issues).
 
 1. **How do I apply compensation?**
