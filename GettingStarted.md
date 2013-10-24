@@ -20,7 +20,7 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         source("http://bioconductor.org/biocLite.R")
         biocLite("spade")
 
-(See http://bioconductor.org/packages/2.12/bioc/html/spade.html for more info.)
+(See http://bioconductor.org/packages/2.13/bioc/html/spade.html for more info.)
 
 1. Test the installation by typing at the R prompt:
 
