@@ -1,26 +1,17 @@
-CytoSPADE is distributed as a multi-platform R package. An interactive GUI is available as a plugin for the [Cytoscape](http://cytoscape.org) Network Visualization Platform.
+SPADE is a multi-platform R package. It takes in FCS files and settings, and outputs graph files (GML), PDFs of the graphs and FCS files with the "cluster" column appended.
 
-## Prerequisites
-1. Version 3.0 or later of [R](http://www.r-project.org/) for your platform:
-    [OSX](http://cran.rstudio.com/bin/macosx/)
-    [Windows](http://cran.rstudio.com/bin/windows/)
-    [Linux](http://cran.rstudio.com/bin/linux/)
+We no longer support the Cytoscape GUI. An interactive viewer is available from www.cytobank.org. The PDF files can be edited (e.g. graphs can be rearranged) with software such as Adobe Illustrator. For more complex usages, many languages are able to read GML files, including R, Mathematica and Python.
 
-    R is available for both 32-bit and 64-bit architectures. Unless you have a compelling reason to do otherwise, we would suggest the 64-bit version of R. 
+We no longer support distribution via CRAN or Bioconductor. The instructions below install directly from Github and will ensure you have the latest release.
 
-2. Version 2.8.x of [Cytoscape](http://chianti.ucsd.edu/Cyto-2_8_3/)
-
-    Note:  On OS X Mountain Lion, you may see a message "Cytoscape is damaged and cannot be opened".  This is due to the Gatekeeper feature which limits installation to authorized developers.  Instructions to temporarily bypass Gatekeeper can be found [here](http://its.uiowa.edu/apps2/support/article/4038)
-
-   
 ## Install
-### Install CytoSPADE R Package
-1. Install the *SPADE* R package from Bioconductor
+1. If you do not have version 3.0 or later of [R](http://www.r-project.org/), install it ([OSX](http://cran.rstudio.com/bin/macosx/), [Windows](http://cran.rstudio.com/bin/windows/), [Linux](http://cran.rstudio.com/bin/linux/)). Unless you have a compelling reason to do otherwise, we suggest the 64-bit version of R. 
 
-        source("http://bioconductor.org/biocLite.R")
-        biocLite("spade")
+1. Install the devtools and SPADE packages:
 
-(See http://bioconductor.org/packages/2.13/bioc/html/spade.html for more info.)
+    R> install.packages("devtools")
+    R> library(devtools)
+    R> devtools::install_github("nolanlab/spade")
 
 1. Test the installation by typing at the R prompt:
 
@@ -34,18 +25,5 @@ CytoSPADE is distributed as a multi-platform R package. An interactive GUI is av
         Loading required package: Rcpp
         Loading required package: RcppEigen
 
-### Install the CytoSPADE Cytoscape plugin
-1. Install [Cytoscape](http://www.cytoscape.org/download.html) (Installers available for all platforms)
-1. Once Cytoscape, R and the SPADE R-package are installed, open R and run the following commands:
-
-        library(spade)
-        SPADE.installPlugin("/Applications/Cytoscape_v2.8.2")
-
-    Change `/Applications/Cytoscape_v2.8.3` in the example above to the path to your Cytoscape installation. On OS X, it is typically in `/Applications/Cytoscape_v2.8.3`. On Windows, it is typically `C:/Program Files/Cytoscape_v2.8.3`. Note: If you use Windows Vista or Windows 7, you need to right-click on R and select "Run as administrator" to be able to save the plugin to your Program Files directory.
-
-    You should see output like the following:
-
-        > Successfully installed CytoSPADE plugin in: /Applications/Cytoscape_v2.8.3/plugins
-
 ## Usage
-Open Cytoscape and select *Plugins -> SPADE* to begin using the Cytoscape plugin. For additional documentation about the R package, you can view the package vignette with `vignette("SPADE")` at the R prompt. Additionally all of the functions in the SPADE R package are documented; view their manual pages with `?<function>`, e.g., `?SPADE.driver`, at the R prompt.
+Edit the file R/inst/runSPADE.R to setup your analysis, then run the file. For additional documentation about the R package, you can view the package vignette with `vignette("SPADE")` at the R prompt. Additionally all of the functions in the SPADE R package are documented; view their manual pages with `?<function>`, e.g., `?SPADE.driver`, at the R prompt.
